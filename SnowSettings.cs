@@ -81,9 +81,13 @@ internal sealed class SnowSettings
     /// <summary>雪花整体不透明度倍率。</summary>
     public double Opacity { get; set; } = 1.0;
 
-    [JsonIgnore]
+    /// <summary>主配置位置：程序目录下的 data\settings.json。</summary>
     public static string ConfigPath =>
         Path.Combine(AppContext.BaseDirectory, "data", "settings.json");
+
+    /// <summary>程序目录不可写时的回退位置，当前用户本地目录。</summary>
+    public static string UserConfigPath =>
+        Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "Snowveil", "settings.json");
 
     private static string PreviousConfigPath =>
         Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.ApplicationData), "Snowveil", "settings.json");
@@ -91,22 +95,29 @@ internal sealed class SnowSettings
     private static string LegacyConfigPath =>
         Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.ApplicationData), "ZenSnow", "settings.json");
 
+    /// <summary>最近一次成功读取或写入的配置路径。</summary>
+    public static string ActiveConfigPath { get; private set; } = ConfigPath;
+
+    /// <summary>最近一次保存失败的原因；保存成功时为 null。</summary>
+    public static string? LastSaveError { get; private set; }
+
     public static SnowSettings Load()
     {
-        try
+        foreach (var path in new[] { ConfigPath, UserConfigPath, PreviousConfigPath, LegacyConfigPath })
         {
-            var path = File.Exists(ConfigPath) ? ConfigPath
-                : File.Exists(PreviousConfigPath) ? PreviousConfigPath : LegacyConfigPath;
-            if (File.Exists(path))
+            try
             {
+                if (!File.Exists(path)) continue;
                 var json = File.ReadAllText(path);
                 var loaded = JsonSerializer.Deserialize<SnowSettings>(json);
-                if (loaded != null) return loaded.Sanitized();
+                if (loaded == null) continue;
+                ActiveConfigPath = path;
+                return loaded.Sanitized();
             }
-        }
-        catch
-        {
-            // 配置坏了就用默认值，不打断启动
+            catch
+            {
+                // 这个位置读不出来就试下一个，全部失败时用默认值，不打断启动
+            }
         }
         return new SnowSettings();
     }
@@ -136,19 +147,32 @@ internal sealed class SnowSettings
         return s;
     }
 
-    public void Save()
+    /// <summary>
+    /// 写入配置。先写程序目录；该目录不可写（例如装进 Program Files 后没有权限）时
+    /// 退到当前用户本地目录。两处都写不进去才返回 false，原因留在 <see cref="LastSaveError"/>。
+    /// </summary>
+    public bool Save()
     {
-        try
+        var json = JsonSerializer.Serialize(this, new JsonSerializerOptions { WriteIndented = true });
+        string? failure = null;
+        foreach (var path in new[] { ConfigPath, UserConfigPath })
         {
-            var dir = Path.GetDirectoryName(ConfigPath);
-            if (!string.IsNullOrEmpty(dir)) Directory.CreateDirectory(dir);
-            var json = JsonSerializer.Serialize(this, new JsonSerializerOptions { WriteIndented = true });
-            File.WriteAllText(ConfigPath, json);
+            try
+            {
+                var dir = Path.GetDirectoryName(path);
+                if (!string.IsNullOrEmpty(dir)) Directory.CreateDirectory(dir);
+                File.WriteAllText(path, json);
+                ActiveConfigPath = path;
+                LastSaveError = null;
+                return true;
+            }
+            catch (Exception ex)
+            {
+                failure = $"{path}（{ex.Message}）";
+            }
         }
-        catch
-        {
-            // 写不进去就算了，下次继续用内存里的值
-        }
+        LastSaveError = failure;
+        return false;
     }
 
     public SnowSettings Clone()

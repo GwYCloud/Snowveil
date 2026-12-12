@@ -1,5 +1,5 @@
 #define MyAppName "Snowveil"
-#define MyAppVersion "1.2"
+#define MyAppVersion "1.2.1"
 #define MyAppPublisher "轨外有云"
 #define MyAppExeName "Snowveil.exe"
 
@@ -10,8 +10,10 @@ AppVersion={#MyAppVersion}
 AppVerName={#MyAppName} {#MyAppVersion}
 AppPublisher={#MyAppPublisher}
 AppPublisherURL=
-DefaultDirName=D:\Snowveil
-UsePreviousAppDir=no
+; 默认装到当前用户的应用目录，不需要管理员权限，也不依赖 D 盘存在
+DefaultDirName={localappdata}\Programs\Snowveil
+; 升级时沿用上一次的安装目录，老用户不会被搬到别处
+UsePreviousAppDir=yes
 DefaultGroupName={#MyAppName}
 DisableProgramGroupPage=yes
 PrivilegesRequired=lowest

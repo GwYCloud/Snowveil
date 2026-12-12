@@ -44,6 +44,8 @@
 
 不想自己编译：[Releases](https://github.com/GwYCloud/Snowveil/releases) 里有现成的安装包 `Snowveil-Setup-*.exe`，自包含单文件，不需要另外装 .NET 运行时。
 
+安装包默认装到当前用户目录 `%LOCALAPPDATA%\Programs\Snowveil`，不需要管理员权限，安装时可以改路径；升级时沿用上一次的安装位置。
+
 安装包没有代码签名，Windows SmartScreen 可能提示「未知发布者」，选「更多信息 → 仍要运行」。
 
 ## 系统要求
@@ -81,7 +83,11 @@ dotnet publish ZenSnow.csproj -c Release -r win-x64 --self-contained true `
 
 ## 配置文件
 
-`%APPDATA%\ZenSnow\settings.json`，字段和菜单一一对应。
+默认写在程序目录下的 `data\settings.json`，字段和设置面板一一对应。
+
+- 程序目录写不进去时（例如装进 Program Files 又没给写权限），自动退到 `%LOCALAPPDATA%\Snowveil\settings.json`，不会悄悄丢设置
+- 读取时按顺序找：程序目录 → `%LOCALAPPDATA%\Snowveil` → 两个旧位置 `%APPDATA%\Snowveil`、`%APPDATA%\ZenSnow`
+- 两处都写不进去时，托盘会弹一次提示，设置面板底部的状态行也会写明失败原因，不会假装保存成功
 
 「风吹向」和「风力」改完约 150ms 自动保存并应用；其他项目要点「应用并保存」才写入。
 
@@ -132,6 +138,7 @@ dotnet publish ZenSnow.csproj -c Release -r win-x64 --self-contained true `
 - 表面几何在独立后台线程采集（UI Automation 缓存、`LVM_GETITEMRECT` / `LVM_GETITEMTEXT`），不在渲染帧里走界面树；图标名称只在内存里做身份匹配，不写日志
 - 空气阻力用 `dv/dt = a - k*v` 解析积分，速度连续衰减，不在终端速度处硬截断
 - 帧间隔由高精度可等待定时器控制，工作量超出预算才让步，不强行降帧
+- 手绘雪花按形状、旋转和亚像素相位预先算成掩码缓存，首次用到时生成一次，之后每帧只做 alpha 混合，不在渲染循环里重画图案
 - GPU 路径（DirectComposition + Direct2D）代码在，但当前普通启动不会走：早先的版本在真实使用中拦截了跨进程鼠标输入，所以暂时只用 GDI。相关取舍记在 [DEVLOG.md](DEVLOG.md)
 
 参考文档：[PHYSICS-REFERENCES.md](PHYSICS-REFERENCES.md)、[SHELL-REFERENCES.md](SHELL-REFERENCES.md)。没有引入 Box2D 之类的物理运行时，也没注入任何第三方进程。
@@ -139,11 +146,11 @@ dotnet publish ZenSnow.csproj -c Release -r win-x64 --self-contained true `
 ## 已知限制
 
 - 多显示器按整个虚拟屏幕铺开，每屏独立底边；负坐标和非矩形布局做了几何模拟，不同 DPI 和热插拔还没在实体多屏上验证
-- 全屏判断看前台窗口所在屏幕的边界，各种全屏应用没逐一验证
+- 全屏判断遍历所有可见的顶层窗口，任意一个铺满它所在的显示器就当作全屏，不只看前台；桌面、任务栏、点击穿透窗口和装饰层不算。各种全屏应用还没逐一验证
 - 锁屏和 UAC 安全桌面不处理
 - 只认标准状态栏控件，自绘状态栏需要另行适配
 - 桌面图标落点默认关：图标就在屏幕最上排，打开后雪几乎停在屏幕顶部
-- 程序集名、命名空间和配置目录沿用历史内部名 `ZenSnow`，没有改，免得老配置和老快捷方式失效
+- 程序集名已经是 `Snowveil`，命名空间、配置字段和目录名仍沿用历史内部名 `ZenSnow`，没有改，免得老配置和老快捷方式失效
 
 ## 截图
 
@@ -151,9 +158,15 @@ dotnet publish ZenSnow.csproj -c Release -r win-x64 --self-contained true `
 |---|---|
 | ![](docs/images/settings.png) | ![](Assets/Snowflakes/snowflakes-review.png) |
 
+## 卸载
+
+先在托盘菜单取消「开机自启」并退出，再用安装目录里的卸载程序，或从 Windows 设置的应用列表卸载。
+
+卸载程序不会递归删除配置：程序目录里的 `data\settings.json` 还在；如果曾经回退到用户目录，还会留下 `%LOCALAPPDATA%\Snowveil\settings.json`。旧版本留下的 `%APPDATA%\ZenSnow`、`%APPDATA%\Snowveil` 里的配置也可以一起删。
+
 ## 版本
 
-`ZenSnow.csproj` 里的版本号是 `1.2.0`。`DEVLOG.md` 里 1.3–1.7.8 的改动已经并进代码，但版本号一直没回填，所以托盘和设置窗口显示的还是 1.2。
+`ZenSnow.csproj` 里的版本号是 `1.2.1`。`DEVLOG.md` 里 1.3–1.7.8 的改动已经并进代码，但版本号一直没跟着回填，所以托盘和设置窗口显示的还是 `1.2`。
 
 ## 开发记录
 

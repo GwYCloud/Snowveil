@@ -19,5 +19,8 @@ Deploy-Desktop.ps1
 preview.png
 v18.png
 
+# 运行期用户配置（程序会在自己旁边建 data\settings.json）
+data/
+
 # 本机验收记录，含本机部署细节
 VALIDATION-20261211.md

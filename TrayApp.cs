@@ -18,6 +18,7 @@ internal sealed class TrayApp : ApplicationContext
     private bool _snowVisible = true;
     private bool _exiting;
     private bool _disposed;
+    private bool _saveFailureNotified;
     private SettingsWindow? _settingsWindow;
 
     public TrayApp(SnowSettings settings)
@@ -71,7 +72,7 @@ internal sealed class TrayApp : ApplicationContext
         _settings.StartWithWindows = IsStartupEnabled();
 
         // 第一次跑给出一次提示，免得不知道图标藏在托盘里
-        if (!File.Exists(SnowSettings.ConfigPath))
+        if (!File.Exists(SnowSettings.ActiveConfigPath))
         {
             _tray.ShowBalloonTip(4000, "Snowveil 已启动",
                 "雪花开始飘了。右键托盘里的雪花图标，可以调数量、速度、大小和风力。",
@@ -266,18 +267,30 @@ internal sealed class TrayApp : ApplicationContext
     {
         _field.Settings = _settings.Clone();
         _overlay.ApplySettings();
-        _settings.Save();
+        SaveSettings();
         // 菜单会在 Closed 里重建，这里不碰 Items，避免在点击回调中清空集合
+    }
+
+    /// <summary>保存配置；写不进去要让人看见，不能默默丢设置。</summary>
+    private void SaveSettings()
+    {
+        if (_settings.Save()) return;
+        if (_saveFailureNotified) return;
+        _saveFailureNotified = true;
+        _tray.ShowBalloonTip(6000, "设置没能保存",
+            "配置写不进程序目录，也写不进用户目录，重启后会回到上次保存的参数。\n"
+            + SnowSettings.LastSaveError,
+            ToolTipIcon.Warning);
     }
 
     private void OpenConfig()
     {
         try
         {
-            if (!File.Exists(SnowSettings.ConfigPath)) _settings.Save();
+            if (!File.Exists(SnowSettings.ActiveConfigPath)) SaveSettings();
             Process.Start(new ProcessStartInfo
             {
-                FileName = SnowSettings.ConfigPath,
+                FileName = SnowSettings.ActiveConfigPath,
                 UseShellExecute = true,
             });
         }
@@ -385,7 +398,7 @@ internal sealed class TrayApp : ApplicationContext
                 key.DeleteValue(RunValueName, false);
             }
             _settings.StartWithWindows = enable;
-            _settings.Save();
+            SaveSettings();
         }
         catch { }
     }

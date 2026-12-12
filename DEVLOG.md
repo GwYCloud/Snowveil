@@ -2,11 +2,13 @@
 
 > 这份是开发过程中的原始记录，按版本从新到旧排列，保留了当时的实现细节和本机部署情况，没有逐条校对。想理解这个项目怎么一步步长出来的可以翻它；入门看 [README.md](README.md)。
 >
-> 注意：记录里的 `ZenSnow` 是历史内部项目名，程序集名、命名空间和配置目录至今沿用。
+> 注意：记录里的 `ZenSnow` 是历史内部项目名，命名空间和配置字段至今沿用；程序集名和 exe 名已经是 `Snowveil`。
 
 # Snowveil · 桌面下雪
 
 给 Windows 桌面加一层会跟窗口互动的下雪特效。独立小程序，不注入 explorer，不装驱动。
+
+1.2.1 公开版补丁（2026-12-13）：安装包默认目录改为当前用户 `%LOCALAPPDATA%\Programs\Snowveil`，`UsePreviousAppDir=yes` 让升级沿用原安装位置；配置写入不再静默失败，程序目录写不进时回退到 `%LOCALAPPDATA%\Snowveil\settings.json`，两处都失败才在托盘提示并写进设置面板状态行；README 更正配置路径、全屏判断、程序集名、图案缓存和托盘形态的过时描述；`.gitignore` 排除 `data/` 与个人配置；`Build-Installer.ps1` 改存 UTF-8 BOM，Windows PowerShell 5.1 能直接跑。回归 265/265，安装 / 自检 / 卸载全链路实机通过。
 
 1.1 已更名为 Snowveil。设置页顶部显示放大的版本号与“BY 轨外有云”，新增高级自定义参数、自由飘雪模式、纯手绘雪花和省电、均衡、丰雪、暴雪四档预设；发布安装包为 `Snowveil-Setup-1.1.exe`。
 

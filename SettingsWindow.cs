@@ -512,7 +512,9 @@ internal sealed class SettingsWindow : Form
         _compass.Strength = next.Wind;
         _compass.Invalidate();
         _apply(next);
-        _status.Text = "已应用并保存。\n所有设置已生效。";
+        _status.Text = SnowSettings.LastSaveError is { } saveError
+            ? $"设置已生效，但没能写入配置文件：\n{saveError}\n下次启动会回到上次保存的参数。"
+            : "已应用并保存。\n所有设置已生效。";
     }
 
     private void SetPresetDraft(SnowSettings preset)
