@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-1.2 -1.2 2.4 2.4" width="128" height="128" stroke-linecap="round" stroke-linejoin="round">
+<polyline fill="none" stroke="#FFFFFF" stroke-width="0.06" points="0,0 0,-0.97 "/>
+<path fill="#FFFFFF" d="M0 -0.18 C-0.23 -0.42 -0.19 -0.79 0 -0.97 C0.19 -0.79 0.23 -0.42 0 -0.18Z"/>
+<polyline fill="none" stroke="#FFFFFF" stroke-width="0.06" points="0,0 0.84,-0.485 "/>
+<path fill="#FFFFFF" d="M0.1559 -0.09 C0.2487 -0.4092 0.5892 -0.5595 0.84 -0.485 C0.7792 -0.2305 0.4787 -0.0108 0.1559 -0.09Z"/>
+<polyline fill="none" stroke="#FFFFFF" stroke-width="0.06" points="-0,0 0.84,0.485 "/>
+<path fill="#FFFFFF" d="M0.1559 0.09 C0.4787 0.0108 0.7792 0.2305 0.84 0.485 C0.5892 0.5595 0.2487 0.4092 0.1559 0.09Z"/>
+<polyline fill="none" stroke="#FFFFFF" stroke-width="0.06" points="-0,0 0,0.97 "/>
+<path fill="#FFFFFF" d="M0 0.18 C0.23 0.42 0.19 0.79 0 0.97 C-0.19 0.79 -0.23 0.42 0 0.18Z"/>
+<polyline fill="none" stroke="#FFFFFF" stroke-width="0.06" points="0,-0 -0.84,0.485 "/>
+<path fill="#FFFFFF" d="M-0.1559 0.09 C-0.2487 0.4092 -0.5892 0.5595 -0.84 0.485 C-0.7792 0.2305 -0.4787 0.0108 -0.1559 0.09Z"/>
+<polyline fill="none" stroke="#FFFFFF" stroke-width="0.06" points="0,0 -0.84,-0.485 "/>
+<path fill="#FFFFFF" d="M-0.1559 -0.09 C-0.4787 -0.0108 -0.7792 -0.2305 -0.84 -0.485 C-0.5892 -0.5595 -0.2487 -0.4092 -0.1559 -0.09Z"/>
+<polygon fill="#FFFFFF" points="0,-0.16 0.1386,-0.08 0.1386,0.08 0,0.16 -0.1386,0.08 -0.1386,-0.08 "/>
+</svg>

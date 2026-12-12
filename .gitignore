@@ -1,0 +1,23 @@
+# 构建输出
+bin/
+obj/
+publish/
+.vs/
+*.user
+*.suo
+
+# 程序与日志
+*.exe
+*.pdb
+*.dll
+debug.log
+
+# 本机部署脚本，依赖开发者自己的桌面自动化工具，不随仓库发布
+Deploy-Desktop.ps1
+
+# 带个人屏幕内容的截图，不随仓库发布
+preview.png
+v18.png
+
+# 本机验收记录，含本机部署细节
+VALIDATION-20261211.md

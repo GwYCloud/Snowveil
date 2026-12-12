@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <rect id="night-tile" x="5" y="5" width="90" height="90" rx="22" data-color="ground" fill="#153342" />
+  <path id="drift-shadow" data-color="ice" d="M15 80H86C82 88 24 89 15 80Z" fill="#7FE4DE" />
+  <path id="snow-drift" data-color="snow" d="M15 81C18 72 25 69 32 72C36 60 48 61 54 67C62 63 71 68 75 73C81 73 85 77 86 81Z" fill="#F5FCFF" />
+  <rect id="crystal-a" x="63.2" y="16" width="3.6" height="28" rx="1.8" data-color="snow" fill="#F5FCFF" />
+  <rect id="crystal-b" x="63.2" y="16" width="3.6" height="28" rx="1.8" transform="rotate(60 65 30)" data-color="snow" fill="#F5FCFF" />
+  <rect id="crystal-c" x="63.2" y="16" width="3.6" height="28" rx="1.8" transform="rotate(120 65 30)" data-color="snow" fill="#F5FCFF" />
+  <path id="branch-a" data-color="snow" d="M63.2 21L58.5 17.5L57 19.5L63.2 24.5H66.8L73 19.5L71.5 17.5L66.8 21Z" fill="#F5FCFF" />
+  <path id="branch-b" data-color="snow" transform="rotate(60 65 30)" d="M63.2 21L58.5 17.5L57 19.5L63.2 24.5H66.8L73 19.5L71.5 17.5L66.8 21Z" fill="#F5FCFF" />
+  <path id="branch-c" data-color="snow" transform="rotate(120 65 30)" d="M63.2 21L58.5 17.5L57 19.5L63.2 24.5H66.8L73 19.5L71.5 17.5L66.8 21Z" fill="#F5FCFF" />
+  <path id="branch-d" data-color="snow" transform="rotate(180 65 30)" d="M63.2 21L58.5 17.5L57 19.5L63.2 24.5H66.8L73 19.5L71.5 17.5L66.8 21Z" fill="#F5FCFF" />
+  <path id="branch-e" data-color="snow" transform="rotate(240 65 30)" d="M63.2 21L58.5 17.5L57 19.5L63.2 24.5H66.8L73 19.5L71.5 17.5L66.8 21Z" fill="#F5FCFF" />
+  <path id="branch-f" data-color="snow" transform="rotate(300 65 30)" d="M63.2 21L58.5 17.5L57 19.5L63.2 24.5H66.8L73 19.5L71.5 17.5L66.8 21Z" fill="#F5FCFF" />
+  <circle id="falling-grain" cx="30" cy="39" r="4.5" data-color="snow" fill="#F5FCFF" />
+</svg>

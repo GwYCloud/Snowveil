@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-1.2 -1.2 2.4 2.4" width="128" height="128" stroke-linecap="round" stroke-linejoin="round">
+<polyline fill="none" stroke="#FFFFFF" stroke-width="0.065" points="0,0 0,-1 "/>
+<polygon fill="#FFFFFF" points="0,-0.48 -0.16,-0.714 0,-1 0.16,-0.714 "/>
+<polyline fill="none" stroke="#FFFFFF" stroke-width="0.085" points="-0.17,-0.45 0,-0.32 0.17,-0.45 "/>
+<polygon fill="#FFFFFF" points="0,-0.1 -0.075,-0.2125 0,-0.35 0.075,-0.2125 "/>
+<polyline fill="none" stroke="#FFFFFF" stroke-width="0.065" points="0,0 0.866,-0.5 "/>
+<polygon fill="#FFFFFF" points="0.4157,-0.24 0.5038,-0.4294 0.7448,-0.43 0.6238,-0.2216 "/>
+<polyline fill="none" stroke="#FFFFFF" stroke-width="0.085" points="0.3047,-0.3722 0.2771,-0.16 0.4747,-0.0778 "/>
+<polygon fill="#FFFFFF" points="0.0866,-0.05 0.1465,-0.1712 0.3031,-0.175 0.2215,-0.0413 "/>
+<polyline fill="none" stroke="#FFFFFF" stroke-width="0.065" points="-0,0 0.866,0.5 "/>
+<polygon fill="#FFFFFF" points="0.4157,0.24 0.6983,0.2184 0.866,0.5 0.5383,0.4956 "/>
+<polyline fill="none" stroke="#FFFFFF" stroke-width="0.085" points="0.4747,0.0778 0.2771,0.16 0.3047,0.3722 "/>
+<polygon fill="#FFFFFF" points="0.0866,0.05 0.2215,0.0413 0.3031,0.175 0.1465,0.1712 "/>
+<polyline fill="none" stroke="#FFFFFF" stroke-width="0.065" points="-0,0 0,1 "/>
+<polygon fill="#FFFFFF" points="0,0.48 0.12,0.651 0,0.86 -0.12,0.651 "/>
+<polyline fill="none" stroke="#FFFFFF" stroke-width="0.085" points="0.17,0.45 0,0.32 -0.17,0.45 "/>
+<polygon fill="#FFFFFF" points="0,0.1 0.075,0.2125 0,0.35 -0.075,0.2125 "/>
+<polyline fill="none" stroke="#FFFFFF" stroke-width="0.065" points="0,-0 -0.866,0.5 "/>
+<polygon fill="#FFFFFF" points="-0.4157,0.24 -0.5383,0.4956 -0.866,0.5 -0.6983,0.2184 "/>
+<polyline fill="none" stroke="#FFFFFF" stroke-width="0.085" points="-0.3047,0.3722 -0.2771,0.16 -0.4747,0.0778 "/>
+<polygon fill="#FFFFFF" points="-0.0866,0.05 -0.1465,0.1712 -0.3031,0.175 -0.2215,0.0413 "/>
+<polyline fill="none" stroke="#FFFFFF" stroke-width="0.065" points="0,0 -0.866,-0.5 "/>
+<polygon fill="#FFFFFF" points="-0.4157,-0.24 -0.6238,-0.2216 -0.7448,-0.43 -0.5038,-0.4294 "/>
+<polyline fill="none" stroke="#FFFFFF" stroke-width="0.085" points="-0.4747,-0.0778 -0.2771,-0.16 -0.3047,-0.3722 "/>
+<polygon fill="#FFFFFF" points="-0.0866,-0.05 -0.2215,-0.0413 -0.3031,-0.175 -0.1465,-0.1712 "/>
+<polygon fill="#FFFFFF" points="0,-0.16 0.1386,-0.08 0.1386,0.08 0,0.16 -0.1386,0.08 -0.1386,-0.08 "/>
+</svg>

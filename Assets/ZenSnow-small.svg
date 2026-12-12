@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <rect id="night-tile" x="3" y="3" width="94" height="94" rx="22" data-color="ground" fill="#153342" />
+  <path id="drift-shadow" data-color="ice" d="M14 80H87C82 89 23 90 14 80Z" fill="#7FE4DE" />
+  <path id="snow-drift" data-color="snow" d="M14 81C18 71 25 70 32 72C37 59 48 62 54 67C62 63 71 68 75 73C81 73 85 77 87 81Z" fill="#F5FCFF" />
+  <rect id="crystal-a" x="62.5" y="15" width="5" height="30" rx="2.5" data-color="snow" fill="#F5FCFF" />
+  <rect id="crystal-b" x="62.5" y="15" width="5" height="30" rx="2.5" transform="rotate(60 65 30)" data-color="snow" fill="#F5FCFF" />
+  <rect id="crystal-c" x="62.5" y="15" width="5" height="30" rx="2.5" transform="rotate(120 65 30)" data-color="snow" fill="#F5FCFF" />
+  <circle id="falling-grain" cx="29" cy="39" r="5" data-color="snow" fill="#F5FCFF" />
+</svg>

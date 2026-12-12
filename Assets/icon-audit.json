@@ -1,0 +1,19 @@
+{
+  "name": "\u843D\u96EA\u6210\u4E18",
+  "sizes": [
+    16,
+    20,
+    24,
+    32,
+    40,
+    48,
+    64,
+    128,
+    256
+  ],
+  "svg": true,
+  "embeddedFonts": false,
+  "snowOnGround": 12.78,
+  "iceOnGround": 8.87,
+  "smallMark": "Simplified crystal and thicker snow base at 16\u201332px; no window frame"
+}

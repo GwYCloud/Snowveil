@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-1.2 -1.2 2.4 2.4" width="128" height="128" stroke-linecap="round" stroke-linejoin="round">
+<polyline fill="none" stroke="#FFFFFF" stroke-width="0.08" points="0,0 0,-1 "/>
+<polyline fill="none" stroke="#FFFFFF" stroke-width="0.07" points="-0.25,-0.53 0,-0.3 0.25,-0.53 "/>
+<polyline fill="none" stroke="#FFFFFF" stroke-width="0.07" points="-0.21,-0.74 0,-0.53 0.21,-0.74 "/>
+<polyline fill="none" stroke="#FFFFFF" stroke-width="0.065" points="-0.12,-0.89 0,-0.76 0.12,-0.89 "/>
+<polyline fill="none" stroke="#FFFFFF" stroke-width="0.055" points="-0.14,-0.43 -0.26,-0.43 "/>
+<polyline fill="none" stroke="#FFFFFF" stroke-width="0.055" points="-0.14,-0.43 -0.14,-0.59 "/>
+<polyline fill="none" stroke="#FFFFFF" stroke-width="0.055" points="-0.12,-0.65 -0.24,-0.65 "/>
+<polyline fill="none" stroke="#FFFFFF" stroke-width="0.055" points="0.14,-0.43 0.26,-0.43 "/>
+<polyline fill="none" stroke="#FFFFFF" stroke-width="0.055" points="0.14,-0.43 0.14,-0.59 "/>
+<polyline fill="none" stroke="#FFFFFF" stroke-width="0.055" points="0.12,-0.65 0.24,-0.65 "/>
+<polyline fill="none" stroke="#FFFFFF" stroke-width="0.08" points="0,0 0.866,-0.5 "/>
+<polyline fill="none" stroke="#FFFFFF" stroke-width="0.07" points="0.334,-0.4815 0.2598,-0.15 0.584,-0.0485 "/>
+<polyline fill="none" stroke="#FFFFFF" stroke-width="0.07" points="0.5359,-0.5519 0.459,-0.265 0.7459,-0.1881 "/>
+<polyline fill="none" stroke="#FFFFFF" stroke-width="0.065" points="0.7108,-0.5489 0.6582,-0.38 0.8308,-0.3411 "/>
+<polyline fill="none" stroke="#FFFFFF" stroke-width="0.055" points="0.3024,-0.3362 0.2424,-0.4402 "/>
+<polyline fill="none" stroke="#FFFFFF" stroke-width="0.055" points="0.3024,-0.3362 0.441,-0.4162 "/>
+<polyline fill="none" stroke="#FFFFFF" stroke-width="0.055" points="0.5029,-0.4289 0.4429,-0.5328 "/>
+<polyline fill="none" stroke="#FFFFFF" stroke-width="0.055" points="0.4424,-0.0938 0.5024,0.0102 "/>
+<polyline fill="none" stroke="#FFFFFF" stroke-width="0.055" points="0.4424,-0.0938 0.581,-0.1738 "/>
+<polyline fill="none" stroke="#FFFFFF" stroke-width="0.055" points="0.6229,-0.2211 0.6829,-0.1172 "/>
+<polyline fill="none" stroke="#FFFFFF" stroke-width="0.08" points="-0,0 0.866,0.5 "/>
+<polyline fill="none" stroke="#FFFFFF" stroke-width="0.07" points="0.584,0.0485 0.2598,0.15 0.334,0.4815 "/>
+<polyline fill="none" stroke="#FFFFFF" stroke-width="0.07" points="0.7459,0.1881 0.459,0.265 0.5359,0.5519 "/>
+<polyline fill="none" stroke="#FFFFFF" stroke-width="0.065" points="0.8308,0.3411 0.6582,0.38 0.7108,0.5489 "/>
+<polyline fill="none" stroke="#FFFFFF" stroke-width="0.055" points="0.4424,0.0938 0.5024,-0.0102 "/>
+<polyline fill="none" stroke="#FFFFFF" stroke-width="0.055" points="0.4424,0.0938 0.581,0.1738 "/>
+<polyline fill="none" stroke="#FFFFFF" stroke-width="0.055" points="0.6229,0.2211 0.6829,0.1172 "/>
+<polyline fill="none" stroke="#FFFFFF" stroke-width="0.055" points="0.3024,0.3362 0.2424,0.4402 "/>
+<polyline fill="none" stroke="#FFFFFF" stroke-width="0.055" points="0.3024,0.3362 0.441,0.4162 "/>
+<polyline fill="none" stroke="#FFFFFF" stroke-width="0.055" points="0.5029,0.4289 0.4429,0.5328 "/>
+<polyline fill="none" stroke="#FFFFFF" stroke-width="0.08" points="-0,0 0,1 "/>
+<polyline fill="none" stroke="#FFFFFF" stroke-width="0.07" points="0.25,0.53 0,0.3 -0.25,0.53 "/>
+<polyline fill="none" stroke="#FFFFFF" stroke-width="0.07" points="0.21,0.74 0,0.53 -0.21,0.74 "/>
+<polyline fill="none" stroke="#FFFFFF" stroke-width="0.065" points="0.12,0.89 0,0.76 -0.12,0.89 "/>
+<polyline fill="none" stroke="#FFFFFF" stroke-width="0.055" points="0.14,0.43 0.26,0.43 "/>
+<polyline fill="none" stroke="#FFFFFF" stroke-width="0.055" points="0.14,0.43 0.14,0.59 "/>
+<polyline fill="none" stroke="#FFFFFF" stroke-width="0.055" points="0.12,0.65 0.24,0.65 "/>
+<polyline fill="none" stroke="#FFFFFF" stroke-width="0.055" points="-0.14,0.43 -0.26,0.43 "/>
+<polyline fill="none" stroke="#FFFFFF" stroke-width="0.055" points="-0.14,0.43 -0.14,0.59 "/>
+<polyline fill="none" stroke="#FFFFFF" stroke-width="0.055" points="-0.12,0.65 -0.24,0.65 "/>
+<polyline fill="none" stroke="#FFFFFF" stroke-width="0.08" points="0,-0 -0.866,0.5 "/>
+<polyline fill="none" stroke="#FFFFFF" stroke-width="0.07" points="-0.334,0.4815 -0.2598,0.15 -0.584,0.0485 "/>
+<polyline fill="none" stroke="#FFFFFF" stroke-width="0.07" points="-0.5359,0.5519 -0.459,0.265 -0.7459,0.1881 "/>
+<polyline fill="none" stroke="#FFFFFF" stroke-width="0.065" points="-0.7108,0.5489 -0.6582,0.38 -0.8308,0.3411 "/>
+<polyline fill="none" stroke="#FFFFFF" stroke-width="0.055" points="-0.3024,0.3362 -0.2424,0.4402 "/>
+<polyline fill="none" stroke="#FFFFFF" stroke-width="0.055" points="-0.3024,0.3362 -0.441,0.4162 "/>
+<polyline fill="none" stroke="#FFFFFF" stroke-width="0.055" points="-0.5029,0.4289 -0.4429,0.5328 "/>
+<polyline fill="none" stroke="#FFFFFF" stroke-width="0.055" points="-0.4424,0.0938 -0.5024,-0.0102 "/>
+<polyline fill="none" stroke="#FFFFFF" stroke-width="0.055" points="-0.4424,0.0938 -0.581,0.1738 "/>
+<polyline fill="none" stroke="#FFFFFF" stroke-width="0.055" points="-0.6229,0.2211 -0.6829,0.1172 "/>
+<polyline fill="none" stroke="#FFFFFF" stroke-width="0.08" points="0,0 -0.866,-0.5 "/>
+<polyline fill="none" stroke="#FFFFFF" stroke-width="0.07" points="-0.584,-0.0485 -0.2598,-0.15 -0.334,-0.4815 "/>
+<polyline fill="none" stroke="#FFFFFF" stroke-width="0.07" points="-0.7459,-0.1881 -0.459,-0.265 -0.5359,-0.5519 "/>
+<polyline fill="none" stroke="#FFFFFF" stroke-width="0.065" points="-0.8308,-0.3411 -0.6582,-0.38 -0.7108,-0.5489 "/>
+<polyline fill="none" stroke="#FFFFFF" stroke-width="0.055" points="-0.4424,-0.0938 -0.5024,0.0102 "/>
+<polyline fill="none" stroke="#FFFFFF" stroke-width="0.055" points="-0.4424,-0.0938 -0.581,-0.1738 "/>
+<polyline fill="none" stroke="#FFFFFF" stroke-width="0.055" points="-0.6229,-0.2211 -0.6829,-0.1172 "/>
+<polyline fill="none" stroke="#FFFFFF" stroke-width="0.055" points="-0.3024,-0.3362 -0.2424,-0.4402 "/>
+<polyline fill="none" stroke="#FFFFFF" stroke-width="0.055" points="-0.3024,-0.3362 -0.441,-0.4162 "/>
+<polyline fill="none" stroke="#FFFFFF" stroke-width="0.055" points="-0.5029,-0.4289 -0.4429,-0.5328 "/>
+<polygon fill="#FFFFFF" points="0,-0.16 0.1386,-0.08 0.1386,0.08 0,0.16 -0.1386,0.08 -0.1386,-0.08 "/>
+</svg>
