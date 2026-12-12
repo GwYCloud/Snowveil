@@ -6,6 +6,8 @@
 
 *A snow overlay for Windows 10/11: snow piles up on window edges, follows windows when you drag them, and falls off when you shake them.*
 
+[![build](https://github.com/GwYCloud/Snowveil/actions/workflows/build.yml/badge.svg)](https://github.com/GwYCloud/Snowveil/actions/workflows/build.yml)
+
 ![设置窗口](docs/images/settings.png)
 
 ## 特性
@@ -37,6 +39,12 @@
 - 16 种原创手绘雪花与冰晶（10 种白雪花 + 6 种浅冰蓝叶片与冰晶），可调混合比例，图案预先缓存，不在每帧生成图片
 - 省电 / 均衡 / 丰雪 / 暴雪四档预设，也可自定义密度、大小、速度、融化时间、雪堆高度、风力、风向（0–360°，0° 向右）
 - 全屏游戏和视频播放时自动隐藏
+
+## 下载与安装
+
+不想自己编译：[Releases](https://github.com/GwYCloud/Snowveil/releases) 里有现成的安装包 `Snowveil-Setup-*.exe`，自包含单文件，不需要另外装 .NET 运行时。
+
+安装包没有代码签名，Windows SmartScreen 可能提示「未知发布者」，选「更多信息 → 仍要运行」。
 
 ## 系统要求
 
